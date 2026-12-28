@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ITACHI</string>
+    <string name="accessibility_label">ITACHI Screen Hands</string>
+    <string name="accessibility_description">Lets ITACHI inspect visible buttons and text and press, scroll, or type when you explicitly ask. Protected by ITACHI Guardian.</string>
+</resources>

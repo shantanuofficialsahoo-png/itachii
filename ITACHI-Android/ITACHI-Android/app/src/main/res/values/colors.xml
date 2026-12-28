@@ -1,0 +1,9 @@
+<resources>
+    <color name="ground">#070A0F</color>
+    <color name="ground_surface">#0D1117</color>
+    <color name="ice">#F1F6F9</color>
+    <color name="mist">#A9B0B5</color>
+    <color name="signal">#80DBED</color>
+    <color name="amber">#F5B85C</color>
+    <color name="verified_green">#4ADE80</color>
+</resources>
